@@ -18,7 +18,7 @@ TODO
 
 ## DO-178C
 
-The document can be found here https://apps.dtic.mil/dtic/tr/fulltext/u2/a558107.pdf
+Basic information about the standard can be found here: https://apps.dtic.mil/dtic/tr/fulltext/u2/a558107.pdf
 
 ## NPR 7150
 
