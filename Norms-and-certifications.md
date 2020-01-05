@@ -18,7 +18,7 @@ TODO
 
 ## DO-178C
 
-TODO
+The document can be found here https://apps.dtic.mil/dtic/tr/fulltext/u2/a558107.pdf
 
 ## NPR 7150
 
