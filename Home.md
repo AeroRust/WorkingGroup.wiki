@@ -6,5 +6,3 @@ This Wiki aims to regroup all the information we could gather about Rust in the 
 
 - Discord : https://discord.gg/BaGFw5u
 - Github : https://github.com/AeroRust/WorkingGroup/
-- 
-
