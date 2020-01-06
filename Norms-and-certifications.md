@@ -2,13 +2,13 @@
 
 Table of content:
 
-- [DO-330](#do-330)
-- [DO-178C](#do-178c)
+- [RTCA DO-330](#do-330)
+- [RTCA DO-178C](#do-178c)
 - [NPR 7150](#npr-7150)
 - [MISRA-C](#misra-c)
 
 
-## DO-330
+## RTCA DO-330
 
 > DO-330 is a set of considerations which can also be used outside airborne and ground based avionics systems.
 > It is not a supplement DO-178C & DO-278A like DO-331, 223, and 333.
@@ -19,7 +19,7 @@ RTCA DO-330 **(paid)**: https://my.rtca.org/NC__Product?id=a1B36000001IcfkEAC
 
 TODO
 
-## DO-178C
+## RTCA DO-178C
 
 Basic information about the standard can be found here: https://apps.dtic.mil/dtic/tr/fulltext/u2/a558107.pdf
 
