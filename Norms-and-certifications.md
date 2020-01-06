@@ -5,6 +5,7 @@ Table of content:
 - [DO-330](#do-330)
 - [DO-178C](#do-178c)
 - [NPR 7150](#npr-7150)
+- [MISRA-C](#misra-c)
 
 
 ## DO-330
@@ -31,4 +32,12 @@ Website: https://nodis3.gsfc.nasa.gov/
 
 The document can be found [on NODIS database](https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_7150_002C_&page_name=main&search_term=NPR%207150).
 
-TODO
+## MISRA-C
+> MISRA C is a set of software development guidelines for the C programming language developed by MISRA (Motor Industry Software Reliability Association).
+> Its aims are to facilitate code safety, security, portability and reliability in the context of embedded systems, specifically those systems programmed in ISO C / C90 / C99.
+
+Wiki page : https://en.wikipedia.org/wiki/MISRA_C
+
+MISRA-RUST : https://github.com/PolySync/misra-rust
+
+> An investigation into what adhering to each MISRA-C rule looks like in Rust. The intention is to decipher how much we "get for free" from the Rust compiler.
