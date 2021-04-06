@@ -4,5 +4,5 @@ This Wiki aims to regroup all the information we could gather about Rust in the 
 
 ## Communication channels
 
-- Discord : https://discord.gg/BaGFw5u
+- Discord : https://discord.gg/Xd98GjuEhu
 - Github : https://github.com/AeroRust/WorkingGroup/
